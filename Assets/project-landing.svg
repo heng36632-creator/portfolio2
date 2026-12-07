@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1408"/>
+      <stop offset="100%" stop-color="#df8908"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="90" y="90" width="1020" height="620" rx="28" fill="rgba(0,0,0,0.22)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="140" y="190" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Landing Page</text>
+  <text x="140" y="250" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#ffe8cf">Product showcase • Clean CTA • Responsive</text>
+  <rect x="140" y="320" width="520" height="320" rx="22" fill="rgba(255,255,255,0.10)"/>
+  <rect x="700" y="340" width="320" height="52" rx="26" fill="#ff6a2a"/>
+  <text x="790" y="375" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Get Started</text>
+  <rect x="700" y="430" width="360" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+  <rect x="700" y="475" width="300" height="26" rx="13" fill="rgba(255,255,255,0.12)"/>
+  <rect x="700" y="520" width="260" height="26" rx="13" fill="rgba(255,255,255,0.10)"/>
+  <text x="700" y="660" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#fff0dc">Add your real screenshot here</text>
+</svg>
